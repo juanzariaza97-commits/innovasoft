@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INNOVASOFT SOLUTIONS | Innovación Tecnológica Integral</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle container -->
+    <div id="tsparticles"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">INNOVASOFT</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#propuesta">Propuesta</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>INNOVASOFT SOLUTIONS</h1>
+            <p>Transformamos tu empresa con ecosistemas tecnológicos integrales. IA, automatización y desarrollo personalizado desde un único proveedor confiable.</p>
+            <button class="cta-button">Comienza tu transformación digital</button>
+        </div>
+    </section>
+
+    <!-- Services Carousel -->
+    <section class="services-section" id="servicios">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="carousel-container">
+            <div class="carousel" id="servicesCarousel">
+                <div class="service-card">
+                    <h3>🤖 Automatización Inteligente</h3>
+                    <p>Implementamos chatbots con IA avanzada, voicebots y RPA que automatizan la atención al cliente 24/7. Reducimos hasta 70% los tiempos de respuesta mientras mejoramos la experiencia del usuario con tecnología conversacional de última generación.</p>
+                </div>
+                <div class="service-card">
+                    <h3>💻 Desarrollo Web & Software Personalizado</h3>
+                    <p>Creamos plataformas de gestión empresarial a medida, adaptadas a las necesidades específicas de cada sector. Desde e-commerce hasta ERP modulares, desarrollamos soluciones escalables que crecen con tu empresa.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🔗 Ecosistema Integrado</h3>
+                    <p>Unificamos todos tus sistemas TIC en una plataforma centralizada. Integramos CRM, facturación, inventarios y APIs de terceros para eliminar la dispersión de datos y optimizar la toma de decisiones.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🛠️ Soporte Técnico Especializado</h3>
+                    <p>Equipo técnico dedicado con alta disponibilidad. Mantenimiento preventivo, actualizaciones continuas y capacitación de tu personal. Tu tranquilidad es nuestra prioridad.</p>
+                </div>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active" onclick="moveCarousel(0)"></span>
+                <span class="dot" onclick="moveCarousel(1)"></span>
+                <span class="dot" onclick="moveCarousel(2)"></span>
+                <span class="dot" onclick="moveCarousel(3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="value-section" id="propuesta">
+        <h2 class="section-title">¿Por qué INNOVASOFT?</h2>
+        <div class="value-grid">
+            <div class="value-card">
+                <div class="value-icon">⚡</div>
+                <h3>Único Proveedor</h3>
+                <p>Elimina la complejidad de coordinar múltiples proveedores. Todo tu ecosistema TIC desde una sola fuente confiable.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🎯</div>
+                <h3>Soluciones a Medida</h3>
+                <p>Cada empresa es única. Desarrollamos software personalizado que se adapta a tus procesos, no al revés.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">📈</div>
+                <h3>Escalabilidad Real</h3>
+                <p>Módulos que crecen contigo. Comienza con lo esencial y expande según tus necesidades sin cambiar de proveedor.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">💰</div>
+                <h3>Modelo Flexible</h3>
+                <p>Proyectos específicos o suscripción recurrente. Elige el modelo que mejor se ajuste a tu presupuesto y necesidades.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🔒</div>
+                <h3>Seguridad Garantizada</h3>
+                <p>Cumplimiento estricto de protección de datos y regulaciones locales. Tu información y la de tus clientes están seguras.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🌱</div>
+                <h3>Compromiso ODS</h3>
+                <p>Infraestructura cloud con energía renovable. Contribuimos a la sostenibilidad mientras optimizamos tu operación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <h2 class="section-title">Nuestro Impacto</h2>
+        <div class="gallery-carousel">
+            <div class="gallery-slide active">
+                <div class="gallery-content">
+                    <h3>Automatización de Procesos</h3>
+                    <p>Reducción del 65% en tiempos de ejecución operativa para empresas del sector retail</p>
+                </div>
+            </div>
+            <div class="gallery-slide">
+                <div class="gallery-content">
+                    <h3>Integración Omnicanal</h3>
+                    <p>Unificación de 12+ canales de comunicación en plataforma única para mejorar el NPS</p>
+                </div>
+            </div>
+            <div class="gallery-slide">
+                <div class="gallery-content">
+                    <h3>IA Conversacional</h3>
+                    <p>Chatbots que resuelven el 80% de consultas automáticamente, disponibles 24/7</p>
+                </div>
+            </div>
+            <div class="gallery-slide">
+                <div class="gallery-content">
+                    <h3>Transformación Digital</h3>
+                    <p>Empresas medianas digitalizadas completamente en menos de 6 meses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <h2 class="section-title">Resultados que hablan</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">70%</div>
+                <div class="stat-label">Reducción de costos operativos</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Soporte técnico disponible</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">85%</div>
+                <div class="stat-label">Aumento en satisfacción del cliente</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Soluciones personalizadas</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contacto">
+        <h2 class="section-title">Hablemos de tu Proyecto</h2>
+        <p style="text-align: center; max-width: 600px; margin: -2rem auto 3rem; color: rgba(255,255,255,0.7);">
+            Completa el formulario y nuestro equipo se pondrá en contacto contigo a la brevedad para explorar cómo podemos ayudarte.
+        </p>
+        <div class="contact-form-container">
+            <form action="#" method="POST" class="contact-form">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Nombre Completo" required>
+                    <label for="name" class="form-label">Nombre Completo</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Correo Electrónico" required>
+                    <label for="email" class="form-label">Correo Electrónico</label>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="company" placeholder="Empresa (Opcional)">
+                    <label for="company" class="form-label">Empresa (Opcional)</label>
+                </div>
+                <div class="form-group full-width">
+                    <textarea name="message" placeholder="Cuéntanos sobre tu proyecto..." rows="5" required></textarea>
+                    <label for="message" class="form-label">Tu mensaje</label>
+                </div>
+                <button type="submit" class="cta-button">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <style>
+        .contact-section {
+            padding: 6rem 5%;
+            background: transparent; /* Changed for particle background */
+        }
+        .contact-form-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--dark-light);
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 245, 255, 0.2);
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+        }
+        .contact-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .form-group {
+            position: relative;
+        }
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(10, 10, 10, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            color: #fff;
+            font-size: 1rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        .contact-form input:focus, .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(0, 245, 255, 0.3);
+        }
+        .contact-form textarea {
+            resize: vertical;
+        }
+        .contact-form .cta-button {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: auto;
+        }
+        .form-label {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            color: rgba(255, 255, 255, 0.5);
+            pointer-events: none;
+            transition: all 0.3s;
+        }
+        .contact-form input:focus + .form-label,
+        .contact-form input:not(:placeholder-shown) + .form-label,
+        .contact-form textarea:focus + .form-label,
+        .contact-form textarea:not(:placeholder-shown) + .form-label {
+            top: -0.75rem;
+            left: 0.75rem;
+            font-size: 0.8rem;
+            color: var(--primary);
+            background: var(--dark-light);
+            padding: 0 0.25rem;
+        }
+        @media (max-width: 768px) {
+            .contact-form {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+                <a href="#">contacto@innovasoft.co</a>
+            </div>
+            <p style="color: rgba(255,255,255,0.5);">© 2025 INNOVASOFT SOLUTIONS. Transformando empresas con tecnología integral.</p>
+            <p style="color: rgba(255,255,255,0.4); margin-top: 1rem; font-size: 0.9rem;">
+                Comprometidos con los ODS 4, 8, 9, 13 y 17 | Energía renovable | Protección de datos
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="accion.js"></script>
+
+</body>
+</html>
